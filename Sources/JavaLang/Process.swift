@@ -52,13 +52,13 @@ open class Process: JavaObject {
   open func destroy()
 
   @JavaMethod
-  open func getInputStream() -> JavaIO.InputStream!
+  open func getInputStream() -> InputStream!
 
   @JavaMethod
   open func pid() -> Int64
 
   @JavaMethod
-  open func getErrorStream() -> JavaIO.InputStream!
+  open func getErrorStream() -> InputStream!
 
   @JavaMethod
   open func waitFor() throws -> Int32

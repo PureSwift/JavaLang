@@ -171,7 +171,7 @@ extension JavaClass<System.LoggerFinder> {
 }
 extension JavaClass<System> {
   @JavaStaticField(isFinal: true)
-  public var `in`: JavaIO.InputStream!
+  public var `in`: InputStream!
 
   @JavaStaticField(isFinal: true)
   public var out: PrintStream!
@@ -228,7 +228,7 @@ extension JavaClass<System> {
   public func gc()
 
   @JavaStaticMethod
-  public func setIn(_ arg0: JavaIO.InputStream?)
+  public func setIn(_ arg0: InputStream?)
 
   @JavaStaticMethod
   public func setOut(_ arg0: PrintStream?)
