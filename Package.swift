@@ -51,7 +51,7 @@ let package = Package(
             name: "JavaLang",
             dependencies: [
                 .product(
-                    name: "SwiftJava",
+                    name: "SwiftJavaStatic",
                     package: "swift-java"
                 ),
                 .product(
@@ -77,7 +77,7 @@ let package = Package(
             name: "JavaAWT",
             dependencies: [
                 .product(
-                    name: "SwiftJava",
+                    name: "SwiftJavaStatic",
                     package: "swift-java"
                 ),
                 .product(
@@ -99,7 +99,7 @@ let package = Package(
             name: "JavaTime",
             dependencies: [
                 .product(
-                    name: "SwiftJava",
+                    name: "SwiftJavaStatic",
                     package: "swift-java"
                 ),
                 .product(
@@ -121,7 +121,7 @@ let package = Package(
             name: "JavaBeans",
             dependencies: [
                 .product(
-                    name: "SwiftJava",
+                    name: "SwiftJavaStatic",
                     package: "swift-java"
                 ),
                 .product(
@@ -147,7 +147,7 @@ let package = Package(
             name: "JavaLangIO",
             dependencies: [
                 .product(
-                    name: "SwiftJava",
+                    name: "SwiftJavaStatic",
                     package: "swift-java"
                 ),
                 .product(
